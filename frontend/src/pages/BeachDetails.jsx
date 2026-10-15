@@ -21,7 +21,7 @@ function BeachDetails() {
     const fetchSafety = async () => {
       try {
         setSafetyLoading(true);
-        const res = await fetch(`http://localhost:5000/api/safety/score/${beach.id}`);
+        const res = await fetch(`https://beachwise.onrender.com/api/safety/score/${beach.id}`);
         if (res.ok) {
           const json = await res.json();
           if (json.success) {

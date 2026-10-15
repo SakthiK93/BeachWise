@@ -38,7 +38,7 @@ function AdminDashboard() {
       try {
         setAnalyticsLoading(true);
         const res = await fetch(
-          `http://localhost:5000/api/admin/analytics?range=${analyticsRange}`,
+          `https://beachwise.onrender.com/api/admin/analytics?range=${analyticsRange}`,
           {
             headers: {
               Authorization: `Bearer ${token}`
@@ -76,19 +76,19 @@ function AdminDashboard() {
           lostItemsResponse,
           eventsResponse
         ] = await Promise.all([
-          fetch("http://localhost:5000/api/admin/stats", {
+          fetch("https://beachwise.onrender.com/api/admin/stats", {
             headers
           }),
 
-          fetch("http://localhost:5000/api/admin/complaints", {
+          fetch("https://beachwise.onrender.com/api/admin/complaints", {
             headers
           }),
 
-          fetch("http://localhost:5000/api/admin/lost-items", {
+          fetch("https://beachwise.onrender.com/api/admin/lost-items", {
             headers
           }),
 
-          fetch("http://localhost:5000/api/events")
+          fetch("https://beachwise.onrender.com/api/events")
         ]);
 
         const statsData = await statsResponse.json();
@@ -135,7 +135,7 @@ function AdminDashboard() {
   ) => {
     try {
       const response = await fetch(
-        `http://localhost:5000/api/complaints/${complaintId}/status`,
+        `https://beachwise.onrender.com/api/complaints/${complaintId}/status`,
         {
           method: "PATCH",
 
@@ -187,7 +187,7 @@ function AdminDashboard() {
 
     try {
       const response = await fetch(
-        "http://localhost:5000/api/events",
+        "https://beachwise.onrender.com/api/events",
         {
           method: "POST",
 
@@ -244,7 +244,7 @@ function AdminDashboard() {
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/events/${eventId}`,
+        `https://beachwise.onrender.com/api/events/${eventId}`,
         {
           method: "DELETE",
 

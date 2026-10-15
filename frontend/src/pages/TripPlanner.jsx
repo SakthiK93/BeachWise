@@ -52,7 +52,7 @@ function TripPlanner() {
     setError("");
 
     try {
-      const response = await fetch("http://localhost:5000/api/ai/plan-trip", {
+      const response = await fetch("https://beachwise.onrender.com/api/ai/plan-trip", {
         method: "POST",
         headers: {
           "Content-Type": "application/json"

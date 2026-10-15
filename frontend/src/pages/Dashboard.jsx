@@ -21,8 +21,8 @@ function Dashboard() {
         };
 
         const [lostResponse, complaintResponse] = await Promise.all([
-          fetch("http://localhost:5000/api/lost-items/my", { headers }),
-          fetch("http://localhost:5000/api/complaints/my", { headers })
+          fetch("https://beachwise.onrender.com/api/lost-items/my", { headers }),
+          fetch("https://beachwise.onrender.com/api/complaints/my", { headers })
         ]);
 
         const lostData = await lostResponse.json();

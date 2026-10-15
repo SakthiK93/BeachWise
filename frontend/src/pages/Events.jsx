@@ -11,7 +11,7 @@ function Events() {
     useState("All Categories");
 
   useEffect(() => {
-    fetch("http://localhost:5000/api/events")
+    fetch("https://beachwise.onrender.com/api/events")
       .then((response) => response.json())
       .then((data) => {
         if (data.success) {

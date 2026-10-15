@@ -18,7 +18,7 @@ export function AuthProvider({ children }) {
       return;
     }
 
-    fetch("http://localhost:5000/api/auth/me", {
+    fetch("https://beachwise.onrender.com/api/auth/me", {
       headers: {
         Authorization: `Bearer ${token}`
       }

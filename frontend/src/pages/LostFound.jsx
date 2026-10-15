@@ -4,7 +4,7 @@ import Navbar from "../components/Navbar";
 import { useAuth } from "../context/AuthContext";
 import "./LostFound.css";
 
-const API_URL = "http://localhost:5000/api/lost-items";
+const API_URL = "https://beachwise.onrender.com/api/lost-items";
 
 const categories = [
   "All Categories",

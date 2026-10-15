@@ -15,7 +15,7 @@ function Safety() {
     // Fetch overview of popular hubs
     const fetchOverview = async () => {
       try {
-        const res = await fetch("http://localhost:5000/api/safety/overview");
+        const res = await fetch("https://beachwise.onrender.com/api/safety/overview");
         if (res.ok) {
           const json = await res.json();
           if (json.success) setOverviewBeaches(json.data);
@@ -32,7 +32,7 @@ function Safety() {
     const fetchScore = async () => {
       try {
         setLoadingScore(true);
-        const res = await fetch(`http://localhost:5000/api/safety/score/${selectedBeachId}`);
+        const res = await fetch(`https://beachwise.onrender.com/api/safety/score/${selectedBeachId}`);
         if (res.ok) {
           const json = await res.json();
           if (json.success) setScoreData(json.data);

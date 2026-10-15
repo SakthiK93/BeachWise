@@ -102,7 +102,7 @@ function Complaint() {
         throw new Error("Authentication required. Please log in again.");
       }
 
-      const response = await fetch("http://localhost:5000/api/complaints", {
+      const response = await fetch("https://beachwise.onrender.com/api/complaints", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -150,7 +150,7 @@ function Complaint() {
 
     try {
       const res = await fetch(
-        `http://localhost:5000/api/complaints/track/${encodeURIComponent(
+        `https://beachwise.onrender.com/api/complaints/track/${encodeURIComponent(
           trackIdInput.trim()
         )}`
       );
