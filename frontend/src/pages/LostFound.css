@@ -1,0 +1,1294 @@
+.lost-found-page {
+  min-height: 100vh;
+  background: #f5fafc;
+  color: #083b5c;
+}
+
+.lost-found-hero {
+  min-height: 430px;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(3, 48, 76, 0.9),
+      rgba(3, 91, 132, 0.55)
+    ),
+    url("/beaches/default_beach.webp") center / cover;
+}
+
+.lost-found-hero-overlay {
+  width: min(1180px, 92%);
+  margin: 0 auto;
+  padding: 80px 0;
+  color: white;
+}
+
+.lost-found-eyebrow,
+.lost-found-section-label {
+  display: block;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.lost-found-eyebrow {
+  margin-bottom: 16px;
+  opacity: 0.9;
+}
+
+.lost-found-hero h1 {
+  margin: 0;
+  font-size: clamp(46px, 6vw, 76px);
+  line-height: 1;
+  font-weight: 800;
+  letter-spacing: -2px;
+}
+
+.lost-found-hero h1 span {
+  color: #8de2ff;
+}
+
+.lost-found-hero p {
+  max-width: 620px;
+  margin: 24px 0 30px;
+  font-size: 18px;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.lost-found-hero-actions {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.lf-primary-button,
+.lf-secondary-button {
+  border: 0;
+  border-radius: 12px;
+  padding: 14px 22px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.lf-primary-button {
+  background: white;
+  color: #087fb7;
+}
+
+.lf-secondary-button {
+  background: rgba(255, 255, 255, 0.13);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.lf-primary-button:hover,
+.lf-secondary-button:hover {
+  transform: translateY(-2px);
+}
+
+.lost-found-content {
+  width: 100%;
+  margin: 0;
+  padding: 0 0 60px;
+}
+
+.lost-found-intro {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 60px;
+  align-items: end;
+  margin-bottom: 42px;
+}
+
+.lost-found-section-label {
+  color: #0786bd;
+  margin-bottom: 12px;
+}
+
+.lost-found-intro h2 {
+  margin: 0;
+  font-size: clamp(34px, 4vw, 50px);
+  line-height: 1.08;
+  letter-spacing: -1.5px;
+}
+
+.lost-found-intro > p {
+  margin: 0;
+  color: #66839a;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.lost-found-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-bottom: 35px;
+}
+
+.lost-found-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: white;
+  border: 1px solid #dcecf3;
+  border-radius: 18px;
+  padding: 22px;
+  box-shadow: 0 10px 30px rgba(16, 74, 102, 0.05);
+}
+
+.lf-stat-icon {
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  background: #edf8fc;
+  font-size: 25px;
+}
+
+.lost-found-stat-card strong {
+  display: block;
+  font-size: 25px;
+  color: #063e61;
+}
+
+.lost-found-stat-card span {
+  display: block;
+  margin-top: 3px;
+  color: #7890a2;
+  font-size: 13px;
+}
+
+.lost-found-controls {
+  display: grid;
+  grid-template-columns: 1fr 220px;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.lf-search-box {
+  height: 54px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 18px;
+  background: white;
+  border: 1px solid #dcecf3;
+  border-radius: 13px;
+}
+
+.lf-search-box span {
+  font-size: 18px;
+}
+
+.lf-search-box input {
+  width: 100%;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #174d6d;
+  font-size: 15px;
+}
+
+.lf-filter-select {
+  height: 54px;
+  padding: 0 15px;
+  border: 1px solid #dcecf3;
+  border-radius: 13px;
+  background: white;
+  color: #174d6d;
+  font-size: 14px;
+  outline: none;
+}
+
+.lost-found-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 40px;
+}
+
+.lost-found-tabs button {
+  border: 1px solid #dcecf3;
+  background: white;
+  color: #58768b;
+  border-radius: 10px;
+  padding: 11px 18px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.lost-found-tabs button.active {
+  background: #078ac1;
+  border-color: #078ac1;
+  color: white;
+}
+
+.lost-found-results-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  margin-bottom: 20px;
+}
+
+.lost-found-results-header > div > span {
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  font-weight: 800;
+  color: #0786bd;
+}
+
+.lost-found-results-header h3 {
+  margin: 7px 0 0;
+  font-size: 26px;
+}
+
+.lf-small-report-button {
+  border: 0;
+  background: #078ac1;
+  color: white;
+  border-radius: 10px;
+  padding: 12px 18px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.lost-found-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.lost-found-card {
+  background: white;
+  border: 1px solid #dcecf3;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 12px 35px rgba(16, 74, 102, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.lost-found-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 40px rgba(16, 74, 102, 0.11);
+}
+
+.lf-card-top {
+  min-height: 150px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 20px;
+}
+
+.lf-card-top.lost {
+  background: #fff3f2;
+}
+
+.lf-card-top.found {
+  background: #effaf5;
+}
+
+.lf-type-badge {
+  padding: 8px 11px;
+  background: white;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+.lf-item-icon {
+  width: 70px;
+  height: 70px;
+  display: grid;
+  place-items: center;
+  border-radius: 18px;
+  background: white;
+  font-size: 34px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+.lf-card-body {
+  padding: 22px;
+}
+
+.lf-card-category {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: #eef7fb;
+  color: #0781b6;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.lf-card-body h3 {
+  margin: 12px 0 9px;
+  font-size: 22px;
+  color: #073f62;
+}
+
+.lf-card-body > p {
+  min-height: 72px;
+  margin: 0 0 20px;
+  color: #718ba0;
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.lf-card-details {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  padding: 16px 0;
+  border-top: 1px solid #edf3f6;
+  border-bottom: 1px solid #edf3f6;
+}
+
+.lf-card-details div {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #718ba0;
+  font-size: 13px;
+}
+
+.lf-card-details strong {
+  color: #315d76;
+}
+
+.lf-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding-top: 17px;
+}
+
+.lf-card-footer > span {
+  color: #8aa0ae;
+  font-size: 11px;
+}
+
+.lf-card-footer button {
+  border: 0;
+  background: #f0fdfa;
+  color: #0f766e;
+  border: 1px solid #ccfbf1;
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-weight: 750;
+  font-size: 12px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.2s ease;
+}
+
+.lf-card-footer button:hover {
+  background: #0f766e;
+  color: white;
+}
+
+.lost-found-empty {
+  padding: 70px 20px;
+  text-align: center;
+  background: white;
+  border: 1px solid #dcecf3;
+  border-radius: 18px;
+}
+
+.lost-found-empty div {
+  font-size: 50px;
+}
+
+.lost-found-empty h3 {
+  margin: 15px 0 5px;
+}
+
+.lost-found-empty p {
+  margin: 0;
+  color: #7890a2;
+}
+
+.lf-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgba(3, 35, 53, 0.58);
+  backdrop-filter: blur(5px);
+}
+
+.lf-modal {
+  width: min(700px, 100%);
+  max-height: 92vh;
+  overflow-y: auto;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.25);
+}
+
+.lf-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 28px 30px 22px;
+  border-bottom: 1px solid #e8f0f4;
+}
+
+.lf-modal-header span {
+  color: #0786bd;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.lf-modal-header h2 {
+  margin: 7px 0 0;
+  font-size: 28px;
+  color: #073f62;
+}
+
+.lf-close-button {
+  width: 38px;
+  height: 38px;
+  border: 0;
+  border-radius: 50%;
+  background: #eef6f9;
+  color: #3b6075;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.lf-form {
+  padding: 28px 30px 30px;
+}
+
+.lf-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-bottom: 18px;
+}
+
+.lf-form-group label {
+  font-size: 13px;
+  font-weight: 700;
+  color: #315d76;
+}
+
+.lf-form-group input,
+.lf-form-group select,
+.lf-form-group textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #d5e6ee;
+  border-radius: 10px;
+  padding: 13px 14px;
+  font-family: inherit;
+  font-size: 14px;
+  color: #204e68;
+  outline: none;
+  background: #fbfdfe;
+}
+
+.lf-form-group textarea {
+  resize: vertical;
+  min-height: 110px;
+}
+
+.lf-form-group input:focus,
+.lf-form-group select:focus,
+.lf-form-group textarea:focus {
+  border-color: #078ac1;
+  box-shadow: 0 0 0 3px rgba(8, 138, 193, 0.08);
+}
+
+.lf-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.lf-form-notice {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  padding: 13px;
+  border-radius: 10px;
+  background: #f1f8fb;
+  color: #658397;
+}
+
+.lf-form-notice span {
+  font-size: 18px;
+}
+
+.lf-form-notice p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.lf-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.lf-cancel-button,
+.lf-submit-button {
+  border: 0;
+  border-radius: 10px;
+  padding: 13px 20px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.lf-cancel-button {
+  background: #edf4f7;
+  color: #547185;
+}
+
+.lf-submit-button {
+  background: #078ac1;
+  color: white;
+}
+
+@media (max-width: 950px) {
+  .lost-found-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .lost-found-intro {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 700px) {
+  .lost-found-hero {
+    min-height: 480px;
+  }
+
+  .lost-found-stat-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lost-found-controls {
+    grid-template-columns: 1fr;
+  }
+
+  .lost-found-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lost-found-results-header {
+    align-items: flex-start;
+    gap: 15px;
+    flex-direction: column;
+  }
+
+  .lf-form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .lost-found-tabs {
+    overflow-x: auto;
+  }
+
+  .lost-found-tabs button {
+    white-space: nowrap;
+  }
+}
+
+.lf-card-image {
+  width: 100%;
+  height: 220px;
+  margin-bottom: 18px;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #f2f7f9;
+}
+
+.lf-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.lf-image-preview {
+  margin-top: 12px;
+  padding: 12px;
+  border: 1px solid #dbe7ec;
+  border-radius: 12px;
+  background: #f8fbfc;
+}
+
+.lf-image-preview img {
+  width: 100%;
+  max-height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.lf-image-preview button {
+  border: none;
+  background: #e74c3c;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.lf-image-preview button:hover {
+  opacity: 0.9;
+}
+
+.lf-form-group small {
+  display: block;
+  margin-top: 6px;
+  color: #718096;
+  font-size: 12px;
+}
+.lf-filter-tabs {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0 28px;
+  align-items: center;
+}
+
+.lf-filter-tabs button {
+  border: 1px solid #d6e4ec;
+  background: #ffffff;
+  color: #31556d;
+  padding: 10px 20px;
+  border-radius: 24px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.lf-filter-tabs button:hover {
+  background: #eef8fc;
+  border-color: #1497d4;
+  color: #087eb7;
+}
+
+.lf-filter-tabs button.active {
+  background: #078ac5;
+  color: white;
+  border-color: #078ac5;
+  box-shadow: 0 4px 12px rgba(8, 138, 197, 0.2);
+}
+.lf-claimed-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.lf-claimed {
+  color: #6f8290;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.lf-remove-btn {
+  border: 1px solid #e25555;
+  background: #fff5f5;
+  color: #d83b3b;
+  padding: 7px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.lf-remove-btn:hover {
+  background: #d83b3b;
+  color: white;
+}
+/* =========================================================
+   LOST & FOUND - FINAL UI POLISH
+   ========================================================= */
+
+.lost-found-page {
+  min-height: 100vh;
+  background: #f5f9fc;
+  color: #123b5d;
+}
+
+/* HERO */
+
+.lost-found-hero {
+  min-height: 420px;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(90deg, rgba(3, 53, 82, 0.82), rgba(3, 53, 82, 0.35)),
+    url("/images/beach-bg.jpg") center/cover no-repeat;
+}
+
+.lost-found-hero-overlay {
+  width: min(1150px, 92%);
+  margin: auto;
+  padding: 80px 0;
+  color: white;
+}
+
+.lost-found-eyebrow,
+.lost-found-section-label,
+.lf-report-section-header > div > span {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: #078ac4;
+}
+
+.lost-found-hero .lost-found-eyebrow {
+  color: #9ee7ff;
+}
+
+.lost-found-hero h1 {
+  margin: 0 0 18px;
+  font-size: clamp(42px, 6vw, 68px);
+  line-height: 1;
+  font-weight: 800;
+  color: white;
+}
+
+.lost-found-hero h1 span {
+  color: #54c7f4;
+}
+
+.lost-found-hero p {
+  max-width: 600px;
+  margin: 0 0 30px;
+  font-size: 18px;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.lost-found-hero-actions {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.lf-primary-button,
+.lf-secondary-button {
+  border: none;
+  border-radius: 12px;
+  padding: 14px 22px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.lf-primary-button {
+  background: #078ac4;
+  color: white;
+}
+
+.lf-primary-button:hover {
+  background: #056f9e;
+  transform: translateY(-2px);
+}
+
+.lf-secondary-button {
+  background: white;
+  color: #087dad;
+  border: 1px solid rgba(255,255,255,0.8);
+}
+
+.lf-secondary-button:hover {
+  transform: translateY(-2px);
+  background: #f2fbff;
+}
+
+/* MAIN CONTENT */
+
+.lost-found-content {
+  width: min(1150px, 92%);
+  margin: auto;
+  padding: 70px 0 100px;
+}
+
+.lost-found-intro {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 50px;
+  margin-bottom: 40px;
+}
+
+.lost-found-intro h2 {
+  margin: 0;
+  font-size: 38px;
+  line-height: 1.15;
+  color: #073b60;
+}
+
+.lost-found-intro p {
+  max-width: 480px;
+  margin: 0;
+  color: #67839a;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* STATS */
+
+.lost-found-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-bottom: 50px;
+}
+
+.lost-found-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+  background: white;
+  border: 1px solid #e2edf3;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(15, 70, 100, 0.06);
+}
+
+.lf-stat-icon {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: #edf8fd;
+  font-size: 22px;
+}
+
+.lost-found-stat-card strong {
+  display: block;
+  font-size: 24px;
+  color: #073b60;
+}
+
+.lost-found-stat-card span {
+  font-size: 13px;
+  color: #7891a3;
+}
+
+/* SEARCH */
+
+.lost-found-controls {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 45px;
+}
+
+.lf-search-box {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: white;
+  border: 1px solid #dce9ef;
+  border-radius: 12px;
+  padding: 0 16px;
+}
+
+.lf-search-box input {
+  width: 100%;
+  border: none;
+  outline: none;
+  padding: 15px 0;
+  font-size: 14px;
+  color: #173f5f;
+  background: transparent;
+}
+
+.lost-found-controls select {
+  min-width: 190px;
+  padding: 0 14px;
+  border: 1px solid #dce9ef;
+  border-radius: 12px;
+  background: white;
+  color: #315b75;
+  outline: none;
+}
+
+/* TYPE FILTER BUTTONS */
+
+.lf-filter-buttons {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 45px;
+}
+
+.lf-filter-buttons button {
+  border: 1px solid #d8e7ee;
+  background: white;
+  color: #42657a;
+  border-radius: 999px;
+  padding: 9px 18px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.lf-filter-buttons button.active {
+  background: #078ac4;
+  color: white;
+  border-color: #078ac4;
+}
+
+/* =========================================================
+   SECTION HEADER
+   ========================================================= */
+
+.lf-report-section {
+  margin-top: 55px;
+}
+
+.lf-report-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #dce9ef;
+}
+
+.lf-report-section-header > div {
+  min-width: 0;
+}
+
+.lf-report-section-header > div > span {
+  margin-bottom: 6px;
+}
+
+.lf-report-section-header h3 {
+  margin: 0;
+  color: #073b60;
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.lf-report-section-header p {
+  margin: 7px 0 0;
+  color: #718a9d;
+  font-size: 14px;
+}
+
+.lf-report-section-header strong {
+  min-width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #e9f7fc;
+  color: #078ac4;
+  font-size: 18px;
+}
+
+/* LOST SECTION */
+
+.lf-report-section:has(.lf-card-top.lost) .lf-report-section-header > div > span {
+  color: #df5264;
+}
+
+/* FOUND SECTION */
+
+.lf-report-section:has(.lf-card-top.found) .lf-report-section-header > div > span {
+  color: #19a66a;
+}
+
+/* =========================================================
+   CARDS
+   ========================================================= */
+
+.lost-found-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.lost-found-card {
+  overflow: hidden;
+  background: white;
+  border: 1px solid #dfebf1;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(20, 70, 95, 0.07);
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.lost-found-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 38px rgba(20, 70, 95, 0.12);
+}
+
+/* CARD TOP */
+
+.lf-card-top {
+  min-height: 105px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 22px;
+}
+
+.lf-card-top.lost {
+  background: linear-gradient(135deg, #fff0f1, #fff7f7);
+}
+
+.lf-card-top.found {
+  background: linear-gradient(135deg, #eafaf4, #f4fcf8);
+}
+
+.lf-type-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: white;
+  color: #16435e;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+.lf-item-icon {
+  width: 58px;
+  height: 58px;
+  display: grid;
+  place-items: center;
+  border-radius: 15px;
+  background: white;
+  font-size: 28px;
+  box-shadow: 0 7px 18px rgba(0,0,0,0.06);
+}
+
+/* CARD BODY */
+
+.lf-card-body {
+  padding: 24px;
+}
+
+.lf-card-category {
+  display: inline-block;
+  margin-bottom: 12px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: #eef8fc;
+  color: #0785bb;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.lf-card-body h3 {
+  margin: 0 0 8px;
+  color: #073b60;
+  font-size: 23px;
+  line-height: 1.25;
+}
+
+.lf-card-body > p {
+  min-height: 45px;
+  margin: 0 0 20px;
+  color: #718ba0;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* IMAGE */
+
+.lf-card-image {
+  width: 100%;
+  margin: 0 0 20px;
+  overflow: hidden;
+  border-radius: 14px;
+  background: #edf4f7;
+}
+
+.lf-card-image img {
+  display: block;
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+}
+
+/* DETAILS */
+
+.lf-card-details {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  padding: 17px 0;
+  border-top: 1px solid #edf1f3;
+  border-bottom: 1px solid #edf1f3;
+}
+
+.lf-card-details > div {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 13px;
+  color: #718a9d;
+}
+
+.lf-card-details strong {
+  color: #315a72;
+  font-weight: 700;
+}
+
+/* FOOTER */
+
+.lf-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 17px;
+}
+
+.lf-card-footer > span {
+  max-width: 65%;
+  overflow: hidden;
+  color: #7691a4;
+  font-size: 12px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.claim-button,
+.lf-card-footer button {
+  border: none;
+  background: transparent;
+  color: #078ac4;
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.claim-button:hover,
+.lf-card-footer button:hover {
+  color: #056b98;
+}
+
+/* EMPTY / ERROR */
+
+.lost-found-empty {
+  padding: 70px 20px;
+  text-align: center;
+  background: white;
+  border: 1px solid #e2edf3;
+  border-radius: 20px;
+}
+
+.lost-found-empty > div {
+  margin-bottom: 15px;
+  font-size: 38px;
+}
+
+.lost-found-empty h3 {
+  margin: 0 0 8px;
+  color: #073b60;
+}
+
+.lost-found-empty p {
+  margin: 0;
+  color: #7891a3;
+}
+
+/* REPORT BUTTON */
+
+.lf-small-report-button {
+  border: none;
+  border-radius: 10px;
+  padding: 12px 18px;
+  background: #078ac4;
+  color: white;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.lf-small-report-button:hover {
+  background: #056f9e;
+}
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 950px) {
+  .lost-found-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .lost-found-intro {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .lost-found-stat-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 650px) {
+  .lost-found-content {
+    width: 94%;
+    padding-top: 45px;
+  }
+
+  .lost-found-hero {
+    min-height: 360px;
+  }
+
+  .lost-found-hero-overlay {
+    padding: 60px 0;
+  }
+
+  .lost-found-hero h1 {
+    font-size: 44px;
+  }
+
+  .lost-found-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lost-found-controls {
+    flex-direction: column;
+  }
+
+  .lost-found-controls select {
+    min-height: 48px;
+  }
+
+  .lf-report-section-header h3 {
+    font-size: 24px;
+  }
+
+  .lf-card-image img {
+    height: 230px;
+  }
+}
